@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-15T17:02:18.592Z",
+  "storeApp": null,
+  "apps": [
+    {
+      "id": "deskbar",
+      "name": "桌面控制台 (DeskBar)",
+      "category": "系统工具",
+      "description": "轻量化桌面顶部毛玻璃控制台：世界时钟、CPU/内存/GPU/网速实时监控、防烧屏黑屏时钟，以及支持拖拽添加应用的纯净无箭头快捷启动坞。",
+      "version": "1.0.0",
+      "changelog": "v1.0.0 首次上架：\n- 纯图标圆角玻璃快捷启动坞，支持直接拖入 .exe 或 .lnk 快捷方式添加\n- 自动解析 .lnk 原版无箭头图标\n- 内置 5 国世界时钟、系统硬件监控与 OLED 防烧屏黑屏模式\n- 附带跨机通用默认配置，更新时自动保留各电脑独立配置",
+      "icon": "",
+      "exe": "DeskBar.exe",
+      "persist": [
+        "config.json",
+        "ui-state.json",
+        "icons"
+      ],
+      "downloadUrl": "https://github.com/spike-png/my-store-repo/releases/download/deskbar-v1.0.0/deskbar-v1.0.0.zip",
+      "assetId": 886182262,
+      "sha256": "f4dedf8088e1792c0d79cff29f01ec2b2fd9e0d25ee8ea808e8e01f26cc00ab4",
+      "size": 32898,
+      "tagName": "deskbar-v1.0.0",
+      "updatedAt": "2026-12-15T17:02:18.592Z"
+    }
+  ]
+}
