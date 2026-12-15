@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T17:33:07.990Z",
+  "updatedAt": "2026-12-15T17:46:10.176Z",
   "storeApp": {
     "id": "mystore",
     "name": "个人应用商店 (MyStore)",
-    "version": "1.0.2",
-    "changelog": "安全与稳定性全面加固（基于 Codex Review 修复）：\n- 修复首次安装应用创建 Windows 快捷方式可能失败的问题（create/replace 兼容）\n- 修复商店放在中文路径下自更新可能乱码的问题（UTF-8 BOM），并新增 .bak 自动备份、重试与失败回滚\n- 完整化应用更新原子回滚逻辑、路径穿越与符号链接防护、精准进程目录匹配\n- 开启渲染进程沙箱，GitHub 密钥严格留在主进程不回传界面，禁止明文降级\n- 发布文件夹自动过滤 .env / 密钥 / 日志等敏感文件，默认防止同版本误覆盖\n- 卸载支持勾选保留本机配置，修复断网检查更新误报与代理错误提示",
-    "exe": "MyStore-v1.0.2.exe",
-    "downloadUrl": "https://github.com/spike-png/my-store-repo/releases/download/mystore-v1.0.2/mystore-v1.0.2.zip",
-    "assetId": 886321356,
-    "sha256": "0abb41fe8c968642f4b743943c03c021187c3252a87389297b232f0dfdbb6a63",
-    "size": 85271166,
-    "tagName": "mystore-v1.0.2",
-    "updatedAt": "2026-12-15T17:33:07.990Z"
+    "version": "1.0.3",
+    "changelog": "深度可靠性加固（全部通过 Codex 多轮深度复审）：\n- 安装/更新/卸载全程校验 .mystore-managed 应用 ID 托管标记，杜绝误删个人文件夹\n- 旧备份清理移出回滚块，旧目录重命名失败绝不误删原程序，更新自动合并新旧保留配置清单\n- 支持并发安装防记录覆盖（单应用操作锁 + installed.json 原子写与损坏保护备份）\n- 商店自更新增加 3 秒启动存活检测与闪退自动回滚、便携/目录版双向格式校验\n- 云端目录提交接入 SHA 乐观锁防并发覆盖，同版本覆盖零断供窗口且自动清理旧包\n- 精确锁定 IPC 来源至商店自身页面，扩充敏感文件排除与深层 config.json 隐私提醒",
+    "exe": "MyStore-v1.0.3.exe",
+    "downloadUrl": "https://github.com/spike-png/my-store-repo/releases/download/mystore-v1.0.3/mystore-v1.0.3.zip",
+    "assetId": 886371310,
+    "sha256": "4cf464270fc27ac90cb266177ba146becf1d19faa170226c5bd4cac7be397c3c",
+    "size": 85275678,
+    "tagName": "mystore-v1.0.3",
+    "updatedAt": "2026-12-15T17:46:10.176Z"
   },
   "apps": [
     {
