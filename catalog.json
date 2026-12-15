@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T17:04:17.326Z",
+  "updatedAt": "2026-12-15T17:33:07.990Z",
   "storeApp": {
     "id": "mystore",
     "name": "个人应用商店 (MyStore)",
-    "version": "1.0.1",
-    "changelog": "修复了商店内可视化一键上传安装包到 GitHub Release 时的请求头兼容问题（ERR_INVALID_ARGUMENT）。",
-    "exe": "MyStore-v1.0.1.exe",
-    "downloadUrl": "https://github.com/spike-png/my-store-repo/releases/download/mystore-v1.0.1/mystore-v1.0.1.zip",
-    "assetId": 886189755,
-    "sha256": "8ea2fe5e44bccb84cec1a680698fa672c174af810affd99b0ae64b91eae0a43f",
-    "size": 85266121,
-    "tagName": "mystore-v1.0.1",
-    "updatedAt": "2026-12-15T17:04:17.326Z"
+    "version": "1.0.2",
+    "changelog": "安全与稳定性全面加固（基于 Codex Review 修复）：\n- 修复首次安装应用创建 Windows 快捷方式可能失败的问题（create/replace 兼容）\n- 修复商店放在中文路径下自更新可能乱码的问题（UTF-8 BOM），并新增 .bak 自动备份、重试与失败回滚\n- 完整化应用更新原子回滚逻辑、路径穿越与符号链接防护、精准进程目录匹配\n- 开启渲染进程沙箱，GitHub 密钥严格留在主进程不回传界面，禁止明文降级\n- 发布文件夹自动过滤 .env / 密钥 / 日志等敏感文件，默认防止同版本误覆盖\n- 卸载支持勾选保留本机配置，修复断网检查更新误报与代理错误提示",
+    "exe": "MyStore-v1.0.2.exe",
+    "downloadUrl": "https://github.com/spike-png/my-store-repo/releases/download/mystore-v1.0.2/mystore-v1.0.2.zip",
+    "assetId": 886321356,
+    "sha256": "0abb41fe8c968642f4b743943c03c021187c3252a87389297b232f0dfdbb6a63",
+    "size": 85271166,
+    "tagName": "mystore-v1.0.2",
+    "updatedAt": "2026-12-15T17:33:07.990Z"
   },
   "apps": [
     {
