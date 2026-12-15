@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T17:02:18.592Z",
-  "storeApp": null,
+  "updatedAt": "2026-12-15T17:04:17.326Z",
+  "storeApp": {
+    "id": "mystore",
+    "name": "个人应用商店 (MyStore)",
+    "version": "1.0.1",
+    "changelog": "修复了商店内可视化一键上传安装包到 GitHub Release 时的请求头兼容问题（ERR_INVALID_ARGUMENT）。",
+    "exe": "MyStore-v1.0.1.exe",
+    "downloadUrl": "https://github.com/spike-png/my-store-repo/releases/download/mystore-v1.0.1/mystore-v1.0.1.zip",
+    "assetId": 886189755,
+    "sha256": "8ea2fe5e44bccb84cec1a680698fa672c174af810affd99b0ae64b91eae0a43f",
+    "size": 85266121,
+    "tagName": "mystore-v1.0.1",
+    "updatedAt": "2026-12-15T17:04:17.326Z"
+  },
   "apps": [
     {
       "id": "deskbar",
