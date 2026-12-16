@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T17:46:10.176Z",
+  "updatedAt": "2026-12-16T11:17:53.664Z",
   "storeApp": {
     "id": "mystore",
     "name": "个人应用商店 (MyStore)",
@@ -15,6 +15,23 @@
     "updatedAt": "2026-12-15T17:46:10.176Z"
   },
   "apps": [
+    {
+      "id": "super-idm",
+      "name": "Super IDM",
+      "category": "媒体工具",
+      "description": "轻量化 Windows 流媒体嗅探与高速多线程下载器：支持 YouTube / B站 / X 秒弹选画质、HLS（含 AES-128）/ DASH / HTTP 断点续传与 FFmpeg 无损混流，内置便携版 FFmpeg、yt-dlp 与浏览器扩展。",
+      "version": "1.2.2",
+      "changelog": "v1.2.2 首次上架 MyStore：\n- 内置便携版 FFmpeg、yt-dlp 与最新 Chromium MV3 浏览器扩展（位于程序目录 browser-extension）\n- 支持 YouTube / B站 / X 零延迟秒弹选画质，以及标准 HLS（含 AES-128 解密）、DASH、HTTP 多线程断点续传\n- 顶部紧凑悬浮下载条不遮挡视频，支持全屏自动隐藏与 B站分 P 精准识别\n- 完成全量安全与可靠性加固（已通过 Codex 多轮深度复审）：跨域凭据 PSL 隔离、文件绝不覆盖、待确认任务 FIFO 队列、大文件接管确认握手防弹窗风暴",
+      "icon": "icons/super-idm.png",
+      "exe": "SuperIDM.exe",
+      "persist": [],
+      "downloadUrl": "https://github.com/spike-png/my-store-repo/releases/download/super-idm-v1.2.2/super-idm-v1.2.2.zip",
+      "assetId": 890104312,
+      "sha256": "d7637234b6902a330d749d464ffdb5c46aaa8e0a6dd775d0a0a076c8dfbfce27",
+      "size": 70399407,
+      "tagName": "super-idm-v1.2.2",
+      "updatedAt": "2026-12-16T11:17:53.664Z"
+    },
     {
       "id": "deskbar",
       "name": "桌面控制台 (DeskBar)",
