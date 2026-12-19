@@ -1,18 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T13:18:32.646Z",
+  "updatedAt": "2026-12-19T13:41:01.142Z",
   "storeApp": {
     "id": "mystore",
     "name": "个人应用商店 (MyStore)",
-    "version": "1.0.3",
-    "changelog": "深度可靠性加固（全部通过 Codex 多轮深度复审）：\n- 安装/更新/卸载全程校验 .mystore-managed 应用 ID 托管标记，杜绝误删个人文件夹\n- 旧备份清理移出回滚块，旧目录重命名失败绝不误删原程序，更新自动合并新旧保留配置清单\n- 支持并发安装防记录覆盖（单应用操作锁 + installed.json 原子写与损坏保护备份）\n- 商店自更新增加 3 秒启动存活检测与闪退自动回滚、便携/目录版双向格式校验\n- 云端目录提交接入 SHA 乐观锁防并发覆盖，同版本覆盖零断供窗口且自动清理旧包\n- 精确锁定 IPC 来源至商店自身页面，扩充敏感文件排除与深层 config.json 隐私提醒",
-    "exe": "MyStore-v1.0.3.exe",
-    "downloadUrl": "https://github.com/spike-png/my-store-repo/releases/download/mystore-v1.0.3/mystore-v1.0.3.zip",
-    "assetId": 886371310,
-    "sha256": "4cf464270fc27ac90cb266177ba146becf1d19faa170226c5bd4cac7be397c3c",
-    "size": 85275678,
-    "tagName": "mystore-v1.0.3",
-    "updatedAt": "2026-12-15T17:46:10.176Z"
+    "version": "1.1.0",
+    "packageType": "installer",
+    "changelog": "【重要升级】v1.1.0 正式切换为秒开标准安装版（NSIS）！\n- 彻底解决单文件便携版每次启动慢的问题，安装后 1 秒内秒开，支持自由选择安装目录（如 D:\\MyStore）\n- 首次切换请直接运行 MyStore-Setup-v1.1.0.exe 完成安装（自动保留原配置、密钥与已装应用），之后即可删掉旧单文件 exe\n- 新增内置无窗口 CLI 模式（--status / --list / --publish）并自动登记路径、附带 CODEX-PUBLISH-GUIDE.md，无源码电脑上的 Codex 也能一键查版本与发布\n- 升级自更新器：后续版本支持一键在线下载新版安装包并原地静默升级（自动备份、3 秒存活检测与闪退回滚）",
+    "exe": "MyStore-Setup-v1.1.0.exe",
+    "downloadUrl": "https://github.com/spike-png/my-store-repo/releases/download/mystore-v1.1.0/mystore-v1.1.0.zip",
+    "assetId": 906141431,
+    "sha256": "ef62ffb567b49eed032b2973ac26f548684a2ea70b0b3e688f0e920b58cb7e08",
+    "size": 93037798,
+    "tagName": "mystore-v1.1.0",
+    "updatedAt": "2026-12-19T13:41:01.142Z"
   },
   "apps": [
     {
