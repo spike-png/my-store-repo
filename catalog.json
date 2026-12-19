@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T11:17:53.664Z",
+  "updatedAt": "2026-12-19T10:27:27.271Z",
   "storeApp": {
     "id": "mystore",
     "name": "个人应用商店 (MyStore)",
@@ -37,21 +37,21 @@
       "name": "桌面控制台 (DeskBar)",
       "category": "系统工具",
       "description": "轻量化桌面顶部毛玻璃控制台：世界时钟、CPU/内存/GPU/网速实时监控、防烧屏黑屏时钟，以及支持拖拽添加应用的纯净无箭头快捷启动坞。",
-      "version": "1.0.0",
-      "changelog": "v1.0.0 首次上架：\n- 纯图标圆角玻璃快捷启动坞，支持直接拖入 .exe 或 .lnk 快捷方式添加\n- 自动解析 .lnk 原版无箭头图标\n- 内置 5 国世界时钟、系统硬件监控与 OLED 防烧屏黑屏模式\n- 附带跨机通用默认配置，更新时自动保留各电脑独立配置",
-      "icon": "",
+      "version": "1.1.0",
+      "changelog": "v1.1.0 全面稳定性与体验重构（已完成 Codex 深度复审 + 58 项隔离测试）：\n- 配置安全升级：支持损坏自动恢复与 .bak 自动备份，原子写入防丢配置，设置保存新增版本并发冲突检测\n- 桌面常驻自愈：Explorer 重启自动重新附着桌面层，睡眠唤醒自动重建采样基线，分辨率/缩放变化自动拉回可见区，再次双击程序可一键找回居中顶栏\n- GPU 与网络更精准：nvidia-smi 异常退出按退避策略自动重连；按网卡独立差分避免 VPN/Wi-Fi 切换假流量尖峰，固定 60 秒波形窗口\n- 多屏黑屏时钟：单调计时器防系统时间回拨、多显示器各自独立全黑覆盖、任意屏幕双击或 Esc 同步退出、修复提示淡出闪烁\n- 视觉与资源打磨：补齐设置窗口深色下拉框/菜单/滚动条模板、嵌入 PerMonitorV2 高 DPI 清单、静态画刷冻结与图标缓存优化、新增轻量日志 deskbar.log 与专属商店图标",
+      "icon": "icons/deskbar.png",
       "exe": "DeskBar.exe",
       "persist": [
         "config.json",
         "ui-state.json",
         "icons"
       ],
-      "downloadUrl": "https://github.com/spike-png/my-store-repo/releases/download/deskbar-v1.0.0/deskbar-v1.0.0.zip",
-      "assetId": 886182262,
-      "sha256": "f4dedf8088e1792c0d79cff29f01ec2b2fd9e0d25ee8ea808e8e01f26cc00ab4",
-      "size": 32898,
-      "tagName": "deskbar-v1.0.0",
-      "updatedAt": "2026-12-15T17:02:18.592Z"
+      "downloadUrl": "https://github.com/spike-png/my-store-repo/releases/download/deskbar-v1.1.0/deskbar-v1.1.0.zip",
+      "assetId": 905488709,
+      "sha256": "b851bacb118e5bc65138db1cd4ed8c20fedb91022dd8f12da43d17be5a64d41b",
+      "size": 58852,
+      "tagName": "deskbar-v1.1.0",
+      "updatedAt": "2026-12-19T10:27:27.271Z"
     }
   ]
 }
