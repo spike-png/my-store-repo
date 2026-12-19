@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T13:41:01.142Z",
+  "updatedAt": "2026-12-19T14:30:54.839Z",
   "storeApp": {
     "id": "mystore",
     "name": "个人应用商店 (MyStore)",
@@ -16,6 +16,23 @@
     "updatedAt": "2026-12-19T13:41:01.142Z"
   },
   "apps": [
+    {
+      "id": "nodescope",
+      "name": "NodeScope",
+      "category": "系统工具",
+      "description": "一键比较 Clash 节点的延迟、抖动、下载速度和出口 IP 质量，检查 ChatGPT、Gemini 公开网页可达性。支持 UDP 采样、流媒体地区检测、时段监测与线路优选。适用于 Windows x64，检测需本机已有 Mihomo 内核和节点配置。",
+      "version": "2.2.0",
+      "changelog": "2.2.0 首次上架 MyStore。\r\n• 支持单独查询出口 IP，核对双源归属和风险标签。\r\n• 可切换本轮与全部结果，按筛选导出 CSV。\r\n• 点击汇总卡片可跨页定位节点或筛选 AI 双通等结果。\r\n• UDP 波形共用刻度，时段监测标注延迟峰值。\r\n• 检测进度平滑更新，保留键盘焦点，支持减少动态效果。",
+      "icon": "icons/nodescope.png",
+      "exe": "NodeScope.exe",
+      "persist": [],
+      "downloadUrl": "https://github.com/spike-png/my-store-repo/releases/download/nodescope-v2.2.0/nodescope-v2.2.0.zip",
+      "assetId": 906312853,
+      "sha256": "5d8c619662b4e2c69b273d738c23d0be7318950868b0ae8db38adbf67b4a8513",
+      "size": 40033650,
+      "tagName": "nodescope-v2.2.0",
+      "updatedAt": "2026-12-19T14:30:54.839Z"
+    },
     {
       "id": "clipflow",
       "name": "ClipFlow 剪切板增强",
