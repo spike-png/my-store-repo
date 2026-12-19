@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T10:27:27.271Z",
+  "updatedAt": "2026-12-19T13:18:32.646Z",
   "storeApp": {
     "id": "mystore",
     "name": "个人应用商店 (MyStore)",
@@ -15,6 +15,23 @@
     "updatedAt": "2026-12-15T17:46:10.176Z"
   },
   "apps": [
+    {
+      "id": "clipflow",
+      "name": "ClipFlow 剪切板增强",
+      "category": "效率工具",
+      "description": "Windows 11 原生 Fluent 风格剪切板增强工具（Tauri 2 轻量常驻）：支持文字/富文本/图片/链接/色值持久化历史、中英文快速搜索与大图长文本预览、置顶收藏与自定义分组、纯文本/Alt+1~9/多选合并粘贴、隐私标记自动排除与 ZIP 备份恢复。",
+      "version": "1.0.0",
+      "changelog": "首个正式版发布（v1.0.0）：\n- 支持纯文本、富文本 HTML、截图图片、链接与色值自动识别及 SQLite + FTS5 持久化存储\n- 支持 Alt+V 鼠标附近呼出、实时搜索高亮、图片大图缩放与长文本快速预览、滚动分页加载\n- 支持置顶收藏、自定义分组、常用片段新建编辑、纯文本粘贴、Alt+1~9 快贴与多选合并粘贴\n- 内置 Windows 隐私剪贴板标记与密码管理器自动排除、精确剪贴板序列号防漏录、单实例保护与 ZIP 备份恢复",
+      "icon": "icons/clipflow.png",
+      "exe": "clipflow.exe",
+      "persist": [],
+      "downloadUrl": "https://github.com/spike-png/my-store-repo/releases/download/clipflow-v1.0.0/clipflow-v1.0.0.zip",
+      "assetId": 906066328,
+      "sha256": "7a102f40ca9af4c4a79604caf204ec977defc905a92be0e912fbf16651ccac4c",
+      "size": 3067472,
+      "tagName": "clipflow-v1.0.0",
+      "updatedAt": "2026-12-19T13:18:32.646Z"
+    },
     {
       "id": "super-idm",
       "name": "Super IDM",
