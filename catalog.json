@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T08:29:18.194Z",
+  "updatedAt": "2026-12-25T08:29:30.836Z",
   "storeApp": {
     "id": "mystore",
     "name": "个人应用商店 (MyStore)",
@@ -16,6 +16,23 @@
     "updatedAt": "2026-12-19T13:41:01.142Z"
   },
   "apps": [
+    {
+      "id": "zhuxiang-workbench",
+      "name": "工作台",
+      "category": "效率工具",
+      "description": "管理项目清单，跟踪进度、修改次数和交付时间。",
+      "version": "1.0.0",
+      "changelog": "首次上架，支持项目状态切换、修改计数和撤销。",
+      "icon": "icons/zhuxiang-workbench.png",
+      "exe": "工作台.exe",
+      "persist": [],
+      "downloadUrl": "https://github.com/spike-png/my-store-repo/releases/download/zhuxiang-workbench-v1.0.0/zhuxiang-workbench-v1.0.0.zip",
+      "assetId": 939485096,
+      "sha256": "9b3c9ff4aa9e8f2fbaab27ec9ecf9709a3d08774079bcbbc707643835e2a05b9",
+      "size": 1918110,
+      "tagName": "zhuxiang-workbench-v1.0.0",
+      "updatedAt": "2026-12-25T08:29:30.836Z"
+    },
     {
       "id": "power-history",
       "name": "开关机记录",
