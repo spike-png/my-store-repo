@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T08:29:30.836Z",
+  "updatedAt": "2026-12-25T08:30:07.087Z",
   "storeApp": {
     "id": "mystore",
     "name": "个人应用商店 (MyStore)",
@@ -16,6 +16,23 @@
     "updatedAt": "2026-12-19T13:41:01.142Z"
   },
   "apps": [
+    {
+      "id": "kedu",
+      "name": "刻度",
+      "category": "效率工具",
+      "description": "用旋钮设置倒计时，支持浅色和深色外观。",
+      "version": "1.0.0",
+      "changelog": "首次上架，支持旋钮调时、暂停与继续计时。",
+      "icon": "icons/kedu.png",
+      "exe": "刻度.exe",
+      "persist": [],
+      "downloadUrl": "https://github.com/spike-png/my-store-repo/releases/download/kedu-v1.0.0/kedu-v1.0.0.zip",
+      "assetId": 939486585,
+      "sha256": "017582f693f16f676e9dbce422a30b66f177e9a77acca467bf6b4ea54a0614fd",
+      "size": 161564871,
+      "tagName": "kedu-v1.0.0",
+      "updatedAt": "2026-12-25T08:30:07.087Z"
+    },
     {
       "id": "zhuxiang-workbench",
       "name": "工作台",
