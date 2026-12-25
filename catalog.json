@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T08:30:41.716Z",
+  "updatedAt": "2026-12-25T08:31:56.743Z",
   "storeApp": {
     "id": "mystore",
     "name": "个人应用商店 (MyStore)",
@@ -16,6 +16,25 @@
     "updatedAt": "2026-12-19T13:41:01.142Z"
   },
   "apps": [
+    {
+      "id": "yingzi",
+      "name": "映字",
+      "category": "媒体工具",
+      "description": "识别视频画面中的文字，翻译并导出成片。支持普通离线翻译和云端精翻。",
+      "version": "1.4.1",
+      "changelog": "首次上架视觉精翻版。云端功能需自备 API 密钥，会向所选服务发送翻译内容，开启视觉精翻时还会发送关键帧。可选的本地大模型需另配。",
+      "icon": "icons/yingzi.png",
+      "exe": "映字.exe",
+      "persist": [
+        "本地模型"
+      ],
+      "downloadUrl": "https://github.com/spike-png/my-store-repo/releases/download/yingzi-v1.4.1/yingzi-v1.4.1.zip",
+      "assetId": 939493738,
+      "sha256": "f135dfad8357a780a6e6f64f19a7d566df639158fd94f8d1248581c694327940",
+      "size": 376813426,
+      "tagName": "yingzi-v1.4.1",
+      "updatedAt": "2026-12-25T08:31:56.743Z"
+    },
     {
       "id": "pomodoro",
       "name": "番茄钟",
